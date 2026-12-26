@@ -1,0 +1,18 @@
+plugins { id 'fabric-loom' version '1.13.6' }
+
+version = '1.0.0'
+group = 'dev.dogbuddy'
+
+dependencies {
+    implementation 'com.alphacephei:vosk:0.3.45'
+    include 'com.alphacephei:vosk:0.3.45'
+    minecraft 'com.mojang:minecraft:1.21.10'
+    mappings loom.officialMojangMappings()
+    modImplementation 'net.fabricmc:fabric-loader:0.18.4'
+    modImplementation 'net.fabricmc.fabric-api:fabric-api:0.138.4+1.21.10'
+}
+
+tasks.withType(JavaCompile).configureEach {
+    options.release = 21
+    options.encoding = 'UTF-8'
+}
